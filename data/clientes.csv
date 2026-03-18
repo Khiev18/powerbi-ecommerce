@@ -1,0 +1,21 @@
+ClienteID,Nombre,Ciudad,País,Segmento,FechaRegistro
+C001,Ana García,Bogotá,Colombia,Premium,2022-05-21
+C002,Carlos López,Buenos Aires,Argentina,Premium,2022-03-13
+C003,María Torres,Bogotá,Colombia,Básico,2022-10-07
+C004,José Martínez,Bogotá,Colombia,Básico,2022-08-05
+C005,Laura Sánchez,Lima,Perú,Premium,2022-02-17
+C006,Pedro Rodríguez,Buenos Aires,Argentina,Premium,2022-09-16
+C007,Sofía Hernández,Montevideo,Uruguay,Premium,2022-10-15
+C008,Luis González,Buenos Aires,Argentina,Básico,2022-11-29
+C009,Carmen Díaz,Barcelona,España,Estándar,2022-04-23
+C010,Miguel Ruiz,Madrid,España,Básico,2022-05-23
+C011,Isabel Moreno,Lima,Perú,Premium,2022-12-24
+C012,Antonio Jiménez,Caracas,Venezuela,Estándar,2022-05-23
+C013,Elena Navarro,Ciudad de México,México,Premium,2022-06-22
+C014,Francisco Pérez,Bogotá,Colombia,Premium,2022-07-14
+C015,Rosa Alonso,Bogotá,Colombia,Estándar,2022-06-26
+C016,Manuel Romero,Montevideo,Uruguay,Estándar,2022-01-23
+C017,Patricia Gutiérrez,Madrid,España,Básico,2022-03-05
+C018,David Serrano,Caracas,Venezuela,Premium,2022-10-10
+C019,Lucía Molina,Santiago,Chile,Básico,2022-11-13
+C020,Roberto Blanco,Quito,Ecuador,Básico,2022-04-09

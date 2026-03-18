@@ -1,0 +1,86 @@
+// ============================================================
+// MEDIDAS DE VENTAS
+// Tabla de hechos: FactVentas
+// ============================================================
+
+// --- MÉTRICAS BASE ---
+
+Total Ventas =
+    SUMX(
+        FILTER(FactVentas, FactVentas[Estado] = "Completado"),
+        FactVentas[MontoTotal]
+    )
+
+Total Órdenes =
+    CALCULATE(
+        DISTINCTCOUNT(FactVentas[OrderID]),
+        FactVentas[Estado] = "Completado"
+    )
+
+Ticket Promedio =
+    DIVIDE([Total Ventas], [Total Órdenes], 0)
+
+Total Unidades =
+    CALCULATE(
+        SUM(FactVentas[Cantidad]),
+        FactVentas[Estado] = "Completado"
+    )
+
+Tasa Devolución % =
+    DIVIDE(
+        CALCULATE(COUNTROWS(FactVentas), FactVentas[Estado] = "Devuelto"),
+        COUNTROWS(FactVentas),
+        0
+    )
+
+
+// --- INTELIGENCIA DE TIEMPO ---
+
+Ventas Mes Anterior =
+    CALCULATE(
+        [Total Ventas],
+        PREVIOUSMONTH(DimCalendario[Fecha])
+    )
+
+Crecimiento MoM % =
+    DIVIDE(
+        [Total Ventas] - [Ventas Mes Anterior],
+        [Ventas Mes Anterior],
+        0
+    )
+
+Ventas Año Anterior =
+    CALCULATE(
+        [Total Ventas],
+        SAMEPERIODLASTYEAR(DimCalendario[Fecha])
+    )
+
+Crecimiento YoY % =
+    DIVIDE(
+        [Total Ventas] - [Ventas Año Anterior],
+        [Ventas Año Anterior],
+        0
+    )
+
+Ventas YTD =
+    TOTALYTD(
+        [Total Ventas],
+        DimCalendario[Fecha]
+    )
+
+Ventas MTD =
+    TOTALMTD(
+        [Total Ventas],
+        DimCalendario[Fecha]
+    )
+
+
+// --- KPI SEMÁFORO ---
+
+Estado Ventas =
+    SWITCH(
+        TRUE(),
+        [Crecimiento MoM %] >= 0.10, "🟢 Excelente",
+        [Crecimiento MoM %] >= 0,    "🟡 Estable",
+        "🔴 Alerta"
+    )

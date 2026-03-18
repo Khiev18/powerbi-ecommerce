@@ -1,0 +1,25 @@
+// ============================================================
+// MEDIDAS DE PRODUCTOS
+// ============================================================
+
+Ranking Producto =
+    RANKX(
+        ALL(DimProductos[Nombre]),
+        [Total Ventas],
+        ,
+        DESC,
+        DENSE
+    )
+
+Es Top 10 =
+    IF([Ranking Producto] <= 10, "⭐ Top 10", "Otros")
+
+Contribución % =
+    DIVIDE(
+        [Total Ventas],
+        CALCULATE([Total Ventas], ALL(DimProductos)),
+        0
+    )
+
+Margen Estimado =
+    [Total Ventas] * 0.35

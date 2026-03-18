@@ -1,0 +1,23 @@
+// ============================================================
+// MEDIDAS DE CLIENTES
+// ============================================================
+
+Clientes Activos =
+    DISTINCTCOUNT(FactVentas[ClienteID])
+
+LTV Promedio =
+    DIVIDE([Total Ventas], [Clientes Activos], 0)
+
+Clientes Recurrentes =
+    COUNTROWS(
+        FILTER(
+            VALUES(FactVentas[ClienteID]),
+            CALCULATE(DISTINCTCOUNT(FactVentas[OrderID])) > 1
+        )
+    )
+
+Tasa Retención % =
+    DIVIDE([Clientes Recurrentes], [Clientes Activos], 0)
+
+Órdenes por Cliente =
+    DIVIDE([Total Órdenes], [Clientes Activos], 0)

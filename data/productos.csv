@@ -1,0 +1,16 @@
+ProductoID,Nombre,Categoría,Precio,Marca,Stock
+P001,Laptop Pro 15,Electrónica,2499.99,TechBrand,190
+P002,Mouse Inalámbrico,Electrónica,89.99,TechBrand,27
+P003,Teclado Mecánico,Electrónica,199.99,KeyMaster,21
+P004,"Monitor 27""",Electrónica,799.99,ViewTech,179
+P005,Auriculares BT,Electrónica,299.99,SoundMax,68
+P006,Silla Ergonómica,Muebles,849.99,ComfortWork,84
+P007,Escritorio Ajustable,Muebles,1299.99,ComfortWork,30
+P008,Lámpara LED,Muebles,129.99,LightHome,69
+P009,Mochila Laptop,Accesorios,149.99,TravelPro,35
+P010,Webcam HD,Electrónica,189.99,TechBrand,107
+P011,Hub USB-C,Electrónica,79.99,TechBrand,81
+P012,Alfombrilla XL,Accesorios,49.99,DeskPad,126
+P013,Soporte Laptop,Accesorios,99.99,DeskPad,172
+P014,Cable HDMI 2m,Accesorios,29.99,ConectaMax,103
+P015,Filtro Privacidad,Accesorios,59.99,ViewTech,51

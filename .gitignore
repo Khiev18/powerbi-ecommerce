@@ -1,0 +1,7 @@
+# Power BI 
+*.pbix.lock 
+# OS 
+.DS_Store 
+Thumbs.db 
+# Temporales 
+*.tmp 
