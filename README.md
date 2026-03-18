@@ -67,4 +67,4 @@ DimClientes   ──── FactVentas ──── DimProductos
 
 ## 👤 Autor
 
-Tu nombre — [LinkedIn](#) · [GitHub](#)
+Anaiz — [LinkedIn](#) · [GitHub](https://github.com/Khiev18)
